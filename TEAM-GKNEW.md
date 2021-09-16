@@ -1,8 +1,10 @@
-Team GKNEW Members  
-(in format: name - role - GitHub username)  
-Tara Yadav - Project Manager - tarayadav  
-Chloe Eggleston - Team Leader - nu11us  
-Sakshi Gera - Secretary - sakshigera  
-Abdul Khalil - Integration Liaison -    
-Michael Norberg - N/A -  
-Guangchen Wang - Customer Liaison -  
+### Team GKNEW Members  
+
+| Name | Role | Github Username |
+| --- | --- | --- |
+| Tara Yadav | Project Manager | tarayadav |
+| Chloe Eggleston | Team Leader | nu11us |
+| Sakshi Gera | Secretary | sakshigera |
+| Abdul Khalil | Integration Liaison | - |
+| Michael Norberg | N/A | - |
+| Guangchen Wang | Customer Liaison | - |
