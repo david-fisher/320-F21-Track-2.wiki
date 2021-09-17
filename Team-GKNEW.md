@@ -7,4 +7,4 @@
 | Sakshi Gera | Secretary | sakshigera |
 | Abdul Khalil | Integration Liaison | - |
 | Michael Norberg | N/A | - |
-| Guangchen Wang | Customer Liaison | - |
+| Guangchen Wang | Customer Liaison | GuangchenW |
