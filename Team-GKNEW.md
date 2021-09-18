@@ -6,5 +6,5 @@
 | Chloe Eggleston | Team Leader | nu11us |
 | Sakshi Gera | Secretary | sakshigera |
 | Abdul Khalil | Integration Liaison | - |
-| Michael Norberg | N/A | - |
+| Michael Norberg | N/A | mjnorberg |
 | Guangchen Wang | Customer Liaison | GuangchenW |
