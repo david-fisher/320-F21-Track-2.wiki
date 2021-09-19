@@ -6,4 +6,4 @@
 | Joseph Daniel Selvaraaj |  Integration Liaison  |        -        |
 |  Makhwarand (Mak) Khan  | Assistant Team Leader |    makhwarand   |
 |      Hiren Bhavsar      |  Assistant Secretary  |  Hiren-Bhavsar  |
-|    Jefferson Esteves    |     Project Leader    |     jenozin     |
+|    Jefferson Esteves    |     Project Manager   |     jenozin     |
