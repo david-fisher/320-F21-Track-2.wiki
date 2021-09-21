@@ -1,5 +1,6 @@
 | Name | Role | GitHub Username | Email |
 | --- | --- | --- | --- |
+| Kevin Luo | Project Manager | kevinluo-hub | rongqiangluo@umass.edu |
 | Matt Hersey | Team Leader | MattHersey01 | mhhersey@umass.edu |
 | Ian Lewis | Secretary | peripatetite | ianlewis@umass.edu |
 | Nic Audette | Integration Liaison | Nickybox | naudette@umass.edu |
