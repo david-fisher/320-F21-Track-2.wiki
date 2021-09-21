@@ -3,5 +3,5 @@
 <ul>
   <li>Peter Belsley - @pbelsley97</li>
   <li>Kyler Schulz - @kschulz20</li>
-  <li>Kevin Vicente - @ImJustTrying</li>
+  <li>Kevin Vicente (Team Leader) - @ImJustTrying</li>
 </ul>
