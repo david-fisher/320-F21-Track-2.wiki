@@ -1,6 +1,6 @@
 Team Minjex
 
-Members:
+     Names         Role      GitHub Username      email
 
 * Matt Hersey - Team Leader - MattHersey01 - mhhersey@umass.edu
 * Ian Lewis - Secretary - peripatetite - ianlewis@umass.edu
