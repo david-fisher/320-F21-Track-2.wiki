@@ -2,9 +2,9 @@ Team Minjex
 
 Members:
 
-Matt Hersey - Team Leader - MattHersey01 - mhhersey@umass.edu
-Ian Lewis - Secretary - peripatetite - ianlewis@umass.edu
-Nic Audette - Integration Liaison - 
-Xuchen Tan - Customer Liaison - 
-Erik Venabele - No Role - ErikUmass - evanable@umass.edu
-Joseph Jenie - No Role - josephbima - bima.jenie@gmail.com
+* Matt Hersey - Team Leader - MattHersey01 - mhhersey@umass.edu
+* Ian Lewis - Secretary - peripatetite - ianlewis@umass.edu
+* Nic Audette - Integration Liaison - 
+* Xuchen Tan - Customer Liaison - 
+* Erik Venabele - No Role - ErikUmass - evanable@umass.edu
+* Joseph Jenie - No Role - josephbima - bima.jenie@gmail.com
