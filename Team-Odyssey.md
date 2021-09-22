@@ -7,4 +7,5 @@
   <li>Kevin Vicente (Team Leader) - @ImJustTrying</li>
   <li>Li Xu (customer liaison) - @Angie-X</li>
   <li>Evan Clarke (secretary) - @evankclarke</li>
+  <li>Hannah Huynh - @</li>
 </ul>
