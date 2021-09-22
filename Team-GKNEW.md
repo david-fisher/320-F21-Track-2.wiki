@@ -5,6 +5,6 @@
 | Tara Yadav | Project Manager | tarayadav |
 | Chloe Eggleston | Team Leader | nu11us |
 | Sakshi Gera | Secretary | sakshigera |
-| Abdul Khalil | Integration Liaison | - |
+| Abdul Khalil | Customer Liaison | - |
 | Michael Norberg | N/A | mjnorberg |
-| Guangchen Wang | Customer Liaison | GuangchenW |
+| Guangchen Wang | Integration Liaison | GuangchenW |
