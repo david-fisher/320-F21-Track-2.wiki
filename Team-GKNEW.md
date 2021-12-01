@@ -45,8 +45,7 @@
 | Syntax | get [propertyName] from [gameObject] |
 | Example | enter |
 | Explanation | Returns the value of the property called [propertyName] from the specified [gameObject]. [gameObject] can either be a register or a stand alone game object. |
-| Errors | If no GameObject or register of the supplied name is found, give an error.
-If no property of the given property name is found, give an error. |
+| Errors | If no GameObject or register of the supplied name is found, give an error. If no property of the given property name is found, give an error. |
 
 ##### Binary expression: [op]
 
