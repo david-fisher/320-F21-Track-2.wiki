@@ -25,7 +25,8 @@
 | Type | Set |
 | --- | --- |
 | Syntax | rset [registerName] to [gameObject] |
-| Example | enter |
+| Example | rset [currPlayer] to [_player1] <br>
+rset [currPlayer] to [bestPlayer] |
 | Explanation | Make the register called [registerName] point to the specified [gameObject]. [gameObject] can either take a [_name] or a [name], meaning it can point to a standalone game object in the game state or copy the content of another register.  |
 | Errors | If no GameObject or register of the supplied name is found, give an error. |
 
@@ -36,8 +37,7 @@
 | Syntax | pset [propertyName] in [gameObject] to [value] |
 | Example | enter |
 | Explanation | Set the property called [propertyName] in [gameObject] to the [value] specified by the user. [gameObject] can either take a register or a standalone game object in the game state. |
-| Errors | If no GameObject or register of the supplied name is found, give an error.
-If no property of the given property name is found, give an error. If the value supplied does not match with the property data type, give an error. |
+| Errors | If no GameObject or register of the supplied name is found, give an error. If no property of the given property name is found, give an error. If the value supplied does not match with the property data type, give an error. |
 
 ##### Property Get: get
 
