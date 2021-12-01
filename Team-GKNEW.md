@@ -25,7 +25,7 @@
 | Type | Set |
 | --- | --- |
 | Syntax | rset [registerName] to [gameObject] |
-| Example | rset [currPlayer] to [_player1] \\ rset [currPlayer] to [bestPlayer] |
+| Example | rset [currPlayer] to [_player1] <br> rset [currPlayer] to [bestPlayer] <br/> |
 | Explanation | Make the register called [registerName] point to the specified [gameObject]. [gameObject] can either take a [_name] or a [name], meaning it can point to a standalone game object in the game state or copy the content of another register.  |
 | Errors | If no GameObject or register of the supplied name is found, give an error. |
 
