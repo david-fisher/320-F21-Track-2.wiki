@@ -34,7 +34,8 @@
 | Type | Set |
 | --- | --- |
 | Syntax | pset [propertyName] in [gameObject] to [value] |
-| Example | enter |
+| Example | pset [money] in [currPlayer] to [100] <br>
+pset [score] in [_player2] to [5] <br/> |
 | Explanation | Set the property called [propertyName] in [gameObject] to the [value] specified by the user. [gameObject] can either take a register or a standalone game object in the game state. |
 | Errors | If no GameObject or register of the supplied name is found, give an error. If no property of the given property name is found, give an error. If the value supplied does not match with the property data type, give an error. |
 
@@ -43,7 +44,8 @@
 | Type | Get |
 | --- | --- |
 | Syntax | get [propertyName] from [gameObject] |
-| Example | enter |
+| Example | get [money] from [currPlayer] <br>
+get [score] from [_player3] <br/> |
 | Explanation | Returns the value of the property called [propertyName] from the specified [gameObject]. [gameObject] can either be a register or a stand alone game object. |
 | Errors | If no GameObject or register of the supplied name is found, give an error.
 If no property of the given property name is found, give an error. |
@@ -53,7 +55,11 @@ If no property of the given property name is found, give an error. |
 | Type | Arithmetic/Logic |
 | --- | --- |
 | Syntax | [value1] [op] [value2] |
-| Example | enter |
+| Example | [10] [>] [5] 
+<br> [5] [+] [10] <br/>
+<br> [get [money] from [currPlayer]] [*] [10] <br/>
+<br> [get [money] from [_player1]] [<] [get [money] from [_player2]] <br/>
+<br> [[10] [>] [5]] [&&] [[7] [>] [1]] <br/> |
 | Explanation | Returns the evaluation of the expression. The operator used is chosen from a list of possible operators (+, -, *, /, >, <, =, ≤, ≥, ≠, &&, ||, probably via some dropdown menu in the editor). The [value] parameter would take an expression that gives a value. |
 | Errors | If any of the [value] is not the correct type, give an error. |
 
