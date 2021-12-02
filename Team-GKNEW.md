@@ -52,7 +52,7 @@
 | Type | Arithmetic/Logic |
 | --- | --- |
 | Syntax | [value1] [op] [value2] |
-| Example | [10] [>] [5] <br> [5] [+] [10] <br/> <br> [get [money] from [currPlayer]] [*] [10] <br/> <br> [get [money] from [_player1]] [<] [get [money] from [_player2]] <br/> <br> [[10] [>] [5]] [&&] [[7] [>] [1]] <br/> |
+| Example | [10] [>] [5] <br> [5] [+] [10] <br/> [get [money] from [currPlayer] ] [*] [10]  <br> [get [money] from [_player1] ] [<] [get [money] from [_player2] ] <br/> [ [10] [>] [5] ] [&&] [ [7] [>] [1] ]|
 | Explanation | Returns the evaluation of the expression. The operator used is chosen from a list of possible operators (+, -, *, /, >, <, =, ≤, ≥, ≠, &&, ||, probably via some dropdown menu in the editor). The [value] parameter would take an expression that gives a value. |
 | Errors | If any of the [value] is not the correct type, give an error. |
 
@@ -61,7 +61,7 @@
 | Type | Logic |
 | --- | --- |
 | Syntax | negate [value] |
-| Example | negate [[5] [<] [10]] <br> negate [2] <br/> |
+| Example | negate [ [5] [<] [10] ] <br> negate [2] <br/> |
 | Explanation | Returns the negation of the boolean expression, or the negative of a number. |
 | Errors | If the value is not negatable, give an error. |
 
@@ -70,7 +70,7 @@
 | Type | String Command |
 | --- | --- |
 | Syntax | length [LiteralNode<string>] |
-| Example | length [get [label] from [currPlayer]] |
+| Example | length [get [label] from [currPlayer] ] |
 | Explanation | Returns the length of a string. |
 | Errors | If the value is not a string, give an error. |
 
@@ -79,7 +79,7 @@
 | Type | Control |
 | --- | --- |
 | Syntax | if [condition] then [List<Node>] else [List<Node>] |
-| Example | if [[5] [=] [5]] then [ <br> rset [currPlayer] to [_player2] <br/> <br> pset [money] in [currPlayer] to [50] <br/> <br> ] else [ <br/> <br> rset [currPlayer] to [_player1] <br/> <br> ] <br/> |
+| Example | if [ [5] [=] [5] ] then [ <br> rset [currPlayer] to [_player2]<br/> pset [money] in [currPlayer] to [50] <br> ] else [ <br/>rset [currPlayer] to [_player1] <br> ] <br/> |
 | Explanation | Choose a list of rules to execute based on the evaluation of the condition. |
 
 ##### While statement: while
@@ -87,7 +87,7 @@
 | Type | Control |
 | --- | --- |
 | Syntax | while [condition] do [List<Node>] |
-| Example | while [[5] [=] [5]] do [ <br> rset [currPlayer] to [_player2] <br/> <br> pset [money] in [currPlayer] to [50] <br/> <br> ] <br/> <br> (this will never stop) <br/> |
+| Example | while [ [5] [=] [5] ] do [ <br> rset [currPlayer] to [_player2] <br/> pset [money] in [currPlayer] to [50] <br> ] <br/> (this will never stop) |
 | Explanation | Execute a list of rules when a condition evaluates to true. |
 
 #### Special Rules
@@ -106,7 +106,7 @@
 | Type | Move |
 | --- | --- |
 | Syntax | move [gameObject] to [tile] |
-| Example | move [currPlayer] to [tile[10]] |
+| Example | move [currPlayer] to [tile[10] ] |
 | Explanation | Set the currTile of the [gameObject] to the specified [tile], while also move the [gameObject] to the list of objects on the tile. |
 | Errors | If [tile] does not exist, give an error. |
 
@@ -133,7 +133,7 @@
 | Type | Special Get |
 | --- | --- |
 | Syntax | nextPlayer[] |
-| Example | rset [currPlayer] to [nextPlayer[]] |
+| Example | rset [currPlayer] to [nextPlayer[] ] |
 | Explanation | Returns the nextPlayer in the list of players based on the current player. |
 | Errors | None |
 
@@ -142,7 +142,7 @@
 | Type | Special Get |
 | --- | --- |
 | Syntax | Invoke[eventName] |
-| Example | Invoke[get [event] from [tile[3]]] |
+| Example | Invoke[get [event] from [tile[3] ] ] |
 | Explanation | Interpret an event with the specified event name. |
 | Errors | If there is no event with the name, give an error. |
 
@@ -151,7 +151,7 @@
 | Type | Special Get |
 | --- | --- |
 | Syntax | Display[String] |
-| Example | Display[“Last Place” [+] Get [“label”] from [Player [2]]] |
+| Example | Display[“Last Place” [+] Get [“label”] from [Player [2] ] ] |
 | Explanation | Display a message on the screen. |
 | Errors | If the input is not a string, give an error. |
 
@@ -162,7 +162,7 @@
 | Type | Special Get |
 | --- | --- |
 | Syntax | draw [placement] from [deck] for [player] |
-| Example | enter |
+| Example | draw [top] from [_deck1] for [currPlayer] <br> draw [random] from [_deck1] for [_player2] <br/> |
 | Explanation | Draw from a deck. Possible options are “top,” “bottom,” and “random.” Puts the card in the specified player’s inventory.  |
 | Errors | If player or deck does not exist, give an error |
 
