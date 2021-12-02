@@ -1,4 +1,4 @@
-### Team GKNEW Members  
+### Team Members  
 
 | Name | Role | Github Username |
 | --- | --- | --- |
@@ -9,6 +9,7 @@
 | Michael Norberg | N/A | mjnorberg |
 | Guangchen Wang | Integration Liaison | GuangchenW |
 
+---
 
 ### Rules Documentation 
 #### Basic Rules
@@ -79,7 +80,7 @@
 | Type | Control |
 | --- | --- |
 | Syntax | if [condition] then [List<Node>] else [List<Node>] |
-| Example | if [ [5] [=] [5] ] then [ <br> rset [currPlayer] to [_player2]<br/> pset [money] in [currPlayer] to [50] <br> ] else [ <br/>rset [currPlayer] to [_player1] <br> ] <br/> |
+| Example | if [ [5] [=] [5] ] then [ <br> &nbsp;  rset [currPlayer] to [_player2]<br/> &nbsp;  pset [money] in [currPlayer] to [50] <br> ] else [ <br/> &nbsp;  rset [currPlayer] to [_player1] <br> ] <br/> |
 | Explanation | Choose a list of rules to execute based on the evaluation of the condition. |
 
 ##### While statement: while
@@ -87,7 +88,7 @@
 | Type | Control |
 | --- | --- |
 | Syntax | while [condition] do [List<Node>] |
-| Example | while [ [5] [=] [5] ] do [ <br> rset [currPlayer] to [_player2] <br/> pset [money] in [currPlayer] to [50] <br> ] <br/> (this will never stop) |
+| Example | while [ [5] [=] [5] ] do [ <br> &nbsp;  rset [currPlayer] to [_player2] <br/> &nbsp;  pset [money] in [currPlayer] to [50] <br> ] <br/> (this will never stop) |
 | Explanation | Execute a list of rules when a condition evaluates to true. |
 
 #### Special Rules
