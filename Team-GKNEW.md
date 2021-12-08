@@ -54,7 +54,7 @@
 | --- | --- |
 | Syntax | [value1] [op] [value2] |
 | Example | [10] [>] [5] <br> [5] [+] [10] <br/> [get [money] from [currPlayer] ] [*] [10]  <br> [get [money] from [_player1] ] [<] [get [money] from [_player2] ] <br/> [ [10] [>] [5] ] [&&] [ [7] [>] [1] ]|
-| Explanation | Returns the evaluation of the expression. The operator used is chosen from a list of possible operators (+, -, *, /, >, <, =, ≤, ≥, ≠, &&, ||, probably via some dropdown menu in the editor). The [value] parameter would take an expression that gives a value. |
+| Explanation | Returns the evaluation of the expression. The operator used is chosen from a list of possible operators (+, -, *, /, >, <, =, ≤, ≥, ≠, &&, \|\|, probably via some dropdown menu in the editor). The [value] parameter would take an expression that gives a value. |
 | Errors | If any of the [value] is not the correct type, give an error. |
 
 ##### Negation: negate
